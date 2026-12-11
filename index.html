@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>데얼스 입점 제안 | 브랜드가 이렇게 소개됩니다</title>
+<meta name="description" content="데얼스에 입점하면 브랜드가 이렇게 소개됩니다. 앱 메인 진열, 활동 기록, 유튜브 콘텐츠까지 실제 화면으로 보여드립니다.">
+<meta name="theme-color" content="#000000">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://don7020.github.io/theres-partner-v3/">
+<meta property="og:site_name" content="Theres 데얼스">
+<meta property="og:title" content="데얼스 입점 제안 | 브랜드가 이렇게 소개됩니다">
+<meta property="og:description" content="앱 메인 진열, 활동 기록, 유튜브 콘텐츠까지. 데얼스가 입점 브랜드를 소개하는 방식입니다.">
+<meta property="og:image" content="https://don7020.github.io/theres-partner-v3/og.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://don7020.github.io/theres-partner-v3/og.jpg?v=1">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+<style>
+:root{
+ --bg:#000;--line:#262626;--ink:#fff;--ink2:#c9c9c9;--mute:#8a8a8a;
+ --silver:linear-gradient(100deg,#8d8d8d 0%,#f4f4f4 22%,#a9a9a9 42%,#ffffff 58%,#8a8a8a 78%,#d9d9d9 100%);
+ --acc:#FF6E33;--acc-d:#E65A20;--peach:#FDF0E8;--peach-line:#FFD2BB;--paper:#fff;--ink-d:#1a1a1a;--ink-d2:#4a4a4a;
+ --ff:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+ --fd:'Archivo Black','Pretendard Variable',Pretendard,sans-serif;
+ --col:520px;--gx:22px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:52px}
+body{margin:0;background:#141414;color:var(--ink);font-family:var(--ff);line-height:1.6;font-size:15px;-webkit-font-smoothing:antialiased;word-break:keep-all}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.page{max-width:var(--col);margin:0 auto;background:var(--bg);min-height:100vh;position:relative;overflow-x:clip;box-shadow:0 0 0 1px #1d1d1d}
+.wrap{position:relative}
+.silver{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.disp{font-family:var(--fd);letter-spacing:-.01em;line-height:.92;text-transform:uppercase}
+
+/* 0. 상단 바 */
+.topbar{border-bottom:1px solid var(--line);background:#000}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 18px}
+.topbar .mark{font-family:var(--fd);font-size:13px;letter-spacing:.06em}
+.topbar .mark i{font-style:normal;color:var(--mute);margin-left:6px;font-family:var(--ff);font-weight:500;letter-spacing:.14em;font-size:11px}
+.share{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid #3a3a3a;border-radius:999px;height:30px;padding:0 12px;font-size:12px;color:var(--ink2);cursor:pointer}
+.share svg{width:14px;height:14px}
+.ribbon{background:#0a0a0a;border-bottom:1px solid var(--line)}
+.ribbon .wrap{padding:11px 18px;font-size:12.5px;color:var(--ink2);line-height:1.45}
+.ribbon b{color:#fff;font-weight:700}
+
+/* 1. 히어로 */
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 60% at 80% 78%,rgba(255,110,51,.28) 0%,rgba(255,110,51,0) 60%),#000}
+.hero .wrap{padding:44px var(--gx) 52px}
+.hero .kicker{font-size:11px;letter-spacing:.22em;color:var(--mute);text-transform:uppercase;margin:0 0 16px}
+.hero h1{margin:0;font-size:clamp(31px,8.6vw,42px);line-height:1.28;letter-spacing:-.035em;font-weight:800}
+.hero .sub{margin:16px 0 0;color:var(--ink2);font-size:15px;line-height:1.7}
+.hero .hcta{display:none}
+.stage{position:relative;margin:38px auto 0;width:62%;max-width:290px}
+.phone{position:relative;border-radius:38px;padding:9px;background:linear-gradient(145deg,#3a3a3a,#111 40%,#2a2a2a);box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 1px #444 inset}
+.phone .scr{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:880/1920;background:#fff}
+.phone .scr video,.phone .scr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chip{position:absolute;z-index:3;background:rgba(18,18,18,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid #3a3a3a;border-radius:14px;padding:9px 12px;font-size:11.5px;color:var(--ink2);line-height:1.35;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.45);animation:floaty 5s ease-in-out infinite}
+.chip b{display:block;font-size:16px;color:#fff;font-weight:800;letter-spacing:-.02em}
+.chip.c1{left:-30%;top:14%}
+.chip.c2{right:-32%;top:42%;animation-delay:-1.6s}
+.chip.c3{left:-26%;bottom:12%;animation-delay:-3.2s}
+.chip.c2 b{color:var(--acc)}
+@keyframes floaty{50%{transform:translateY(-8px)}}
+.down{display:flex;justify-content:center;margin-top:34px}
+.down a{width:38px;height:38px;border:1px solid rgba(255,255,255,.45);border-radius:50%;display:grid;place-items:center;animation:bob 2.2s ease-in-out infinite}
+.down svg{width:16px;height:16px}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+/* 2. 고정 탭 */
+.tabs{position:sticky;top:0;z-index:40;background:rgba(0,0,0,.92);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.tabs a{height:50px;display:grid;place-items:center;font-size:13.5px;font-weight:600;color:var(--mute);position:relative}
+.tabs a.on{color:#fff}
+.tabs a.on::after{content:"";position:absolute;left:24%;right:24%;bottom:-1px;height:2px;background:var(--silver)}
+
+/* 공통 */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.sec{padding:0 0 64px;border-top:1px solid var(--line)}
+.sec .hd{padding:56px var(--gx) 22px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+.sec .num{font-family:var(--fd);font-size:64px;line-height:.8}
+.sec .hd .t{text-align:right}
+.sec .hd .t .disp{font-size:22px}
+.sec .hd .t small{display:block;font-size:12.5px;color:var(--mute);margin-top:6px}
+.sec .intro{padding:0 var(--gx);margin:0;color:var(--ink2);font-size:15px;line-height:1.75}
+.sec .intro b{color:#fff}
+.tp{margin:30px var(--gx) 0;border:1px solid #333;border-radius:14px;padding:16px 16px 15px;background:linear-gradient(180deg,#111,#0a0a0a)}
+.tp .lb{display:flex;justify-content:space-between;align-items:center;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.tp .lb span:first-child{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.tp .lb span:last-child{color:var(--mute);letter-spacing:.06em}
+.tp b{display:block;font-size:15.5px;line-height:1.45;margin-bottom:4px}
+.tp p{margin:0;font-size:13.5px;color:var(--ink2);line-height:1.65}
+.tp em{font-style:normal;color:#fff;font-weight:700}
+
+/* 마우스로 잡아 넘기기 */
+.dragx{cursor:grab}
+.dragx.drag{cursor:grabbing;scroll-snap-type:none!important;user-select:none}
+.dragx.drag *{pointer-events:none}
+.dragx img{-webkit-user-drag:none;user-select:none}
+
+/* 3. 앱 메인 진열 예시 */
+.mods{display:grid;gap:40px;padding-top:30px}
+.mod .mt{display:flex;align-items:center;gap:2px;padding:0 var(--gx) 12px;margin:0;font-size:19px;font-weight:800;letter-spacing:-.02em}
+.mod .mt svg{width:20px;height:20px;transform:rotate(180deg);opacity:.9}
+.mc{position:relative;margin:0 var(--gx);border-radius:16px;overflow:hidden;background:#111;aspect-ratio:4/5.5}
+.mc video,.mc .pst{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.7) 58%,rgba(0,0,0,.94) 100%);pointer-events:none;z-index:1}
+.mc .lg{position:absolute;top:14px;left:14px;z-index:2;width:46px;height:46px;border-radius:50%;overflow:hidden;background:#fff;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.3)}
+.mc .lg img{width:100%;height:100%;object-fit:cover}
+.mc .lg b{color:#111;font-size:10px;font-weight:800;letter-spacing:-.02em}
+.mc .bw{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:16px}
+.mc .inf{display:flex;justify-content:space-between;align-items:center;padding:0 14px 12px;font-size:14.5px;font-weight:700}
+.mc .inf i{font-style:normal;color:#9a9a9a;font-weight:400;margin:0 6px}
+.mc .va{display:inline-flex;align-items:center;gap:2px;font-size:12.5px;font-weight:600;background:none;border:0;cursor:pointer;padding:4px 0}
+.mc .va svg{width:14px;height:14px}
+.sl{display:grid;grid-auto-flow:column;grid-auto-columns:31%;gap:8px;overflow-x:auto;padding:0 14px;scroll-snap-type:x mandatory;scroll-padding-left:14px;scrollbar-width:none;overscroll-behavior-x:contain}
+.sl::-webkit-scrollbar{display:none}
+.pc{display:block;scroll-snap-align:start;min-width:0}
+.pc .th{aspect-ratio:1;background:#fff;border-radius:6px;overflow:hidden}
+.pc .th img{width:100%;height:100%;object-fit:cover}
+.pc .nm{font-size:12px;color:#e6e6e6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:7px}
+.pc .pr{font-size:13px;font-weight:800;margin-top:1px}
+
+.marq{display:flex;overflow:hidden;white-space:nowrap;user-select:none}
+.marq .tr{display:flex;flex:none;animation:mq 30s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
+.band{border-top:1px solid var(--line);padding:16px 0;background:#070707}
+.band span{font-family:var(--fd);font-size:20px;letter-spacing:.04em;padding-right:28px}
+.band span:nth-child(2n){color:var(--mute)}
+
+/* 4. 활동 기록 */
+.ab{display:grid;grid-template-areas:"q" "fig" "body";padding-top:46px}
+.ab .q{grid-area:q;display:flex;gap:10px;align-items:baseline;padding:0 var(--gx) 14px;margin:0;font-size:18px;font-weight:800;line-height:1.4;letter-spacing:-.02em}
+.ab .q i{flex:none;font-style:normal;font-family:var(--fd);font-size:13px;color:var(--acc)}
+.ab .q em{font-style:normal;color:var(--acc)}
+.ab .fig{grid-area:fig}
+.ab .body{grid-area:body}
+.fig{margin:0 var(--gx);border-radius:14px;overflow:hidden;background:#111}
+.fig img{width:100%}
+.ab p{padding:16px var(--gx) 0;margin:0;color:var(--ink2);font-size:14.5px;line-height:1.75}
+.ab p b{color:#fff}
+.ab p em{font-style:normal;color:#ffb38f;font-weight:700}
+.dl{list-style:none;margin:0;padding:14px var(--gx) 0;display:grid;gap:7px}
+.dl li{position:relative;padding-left:18px;font-size:14px;color:var(--ink2);line-height:1.55}
+.dl li::before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;background:var(--acc);transform:rotate(45deg)}
+.dl li b{color:#fff}
+.anum{display:grid;gap:8px;margin:18px var(--gx) 0}
+.anum div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border:1px solid #2c2c2c;border-radius:12px;padding:13px 16px;background:#0c0c0c}
+.anum span{font-size:13.5px;color:var(--ink2)}
+.anum strong{flex:none;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--acc);font-variant-numeric:tabular-nums}
+.mo-rise{opacity:0;transform:translateY(60px) scale(.96);transition:opacity 1s ease,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mo-rise.in{opacity:1;transform:none}
+.mo-rise.in img{animation:floaty 6s ease-in-out 1.3s infinite}
+.mo-wipe img{clip-path:inset(0 100% 0 0);transition:clip-path 2s cubic-bezier(.6,.05,.25,1)}
+.mo-wipe.in img{clip-path:inset(0 0 0 0)}
+.mo-zoom img{transform:scale(1.18);opacity:0;transition:transform 1.8s cubic-bezier(.2,.7,.2,1),opacity 1s ease}
+.mo-zoom.in img{transform:none;opacity:1}
+.mo-pan{opacity:0;transition:opacity 1s ease}
+.mo-pan img{transform:translateX(8%) scale(1.08);transition:transform 2s cubic-bezier(.2,.7,.2,1)}
+.mo-pan.in{opacity:1}
+.mo-pan.in img{transform:none}
+.crew{margin-top:4px}
+.crew .tr{animation-duration:46s}
+.crew img{height:200px;width:auto;margin-right:6px;border-radius:10px;flex:none}
+.ab.full{display:block}
+
+/* 5. 유튜브 */
+.yt{display:grid;grid-auto-flow:column;grid-auto-columns:58%;gap:12px;overflow-x:auto;padding:26px var(--gx) 4px;scroll-snap-type:x mandatory;scroll-padding-left:var(--gx);scrollbar-width:none;overscroll-behavior-x:contain}
+.yt::-webkit-scrollbar{display:none}
+.yi{scroll-snap-align:start;min-width:0}
+.yv{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#111}
+.yv video,.yv .pst{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.yv .bd{position:absolute;top:10px;left:10px;z-index:2;display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;background:rgba(0,0,0,.6);border-radius:999px;padding:4px 9px}
+.yv .bd i{width:7px;height:7px;border-radius:50%;background:#ff3b30;display:block}
+.yi .cp{font-size:14px;font-weight:700;line-height:1.4;margin-top:10px}
+.yi .lk{display:inline-flex;align-items:center;gap:4px;margin-top:6px;font-size:12.5px;color:var(--ink2);border-bottom:1px solid #555;padding-bottom:1px}
+.swh{display:flex;align-items:center;gap:8px;padding:10px var(--gx) 0;font-size:12px;color:var(--mute)}
+.swh svg{width:14px;height:14px}
+.ynum{display:grid;grid-template-columns:repeat(3,1fr);margin:28px var(--gx) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ynum div{padding:16px 0 14px;text-align:center}
+.ynum div+div{border-left:1px solid var(--line)}
+.ynum strong{display:block;font-size:21px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.ynum span{display:block;font-size:11.5px;color:var(--mute);margin-top:2px}
+
+/* 6. 제안 구간 */
+.join{background:var(--paper);color:var(--ink-d);padding:0 0 10px}
+.join .top{background:var(--peach);border-bottom:1px solid var(--peach-line)}
+.join .top .wrap{padding:56px var(--gx) 40px}
+.join .logo{height:20px;width:auto;margin-bottom:26px}
+.join h2{margin:0;font-size:28px;line-height:1.35;letter-spacing:-.025em;font-weight:800}
+.join .top p{margin:16px 0 0;color:var(--ink-d2);font-size:15px;line-height:1.75}
+.join .top p.k{margin:0 0 12px;color:var(--acc-d);font-size:12px;font-weight:700;letter-spacing:.04em}
+.join .blk{padding:44px var(--gx) 0}
+.join .blk h3{font-size:19px;font-weight:800;letter-spacing:-.02em;margin:0 0 16px}
+.three{display:grid;gap:10px}
+.three .it{display:flex;gap:14px;align-items:flex-start;border:1px solid #ececec;border-radius:14px;padding:16px}
+.three .n{flex:none;font-family:var(--fd);font-size:13px;width:30px;height:30px;border-radius:50%;background:var(--ink-d);color:#fff;display:grid;place-items:center}
+.three b{display:block;font-size:15.5px;margin-bottom:3px}
+.three p{margin:0;font-size:13.5px;color:var(--ink-d2);line-height:1.65}
+.three small{display:block;margin-top:6px;font-size:11.5px;color:#9a9a9a}
+.stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #e6e6e6}
+.stats div{padding:16px 4px 16px 0;border-bottom:1px solid #e6e6e6}
+.stats div:nth-child(2n){padding-left:16px;border-left:1px solid #e6e6e6}
+.stats strong{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;line-height:1.2;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:12.5px;color:var(--ink-d2);margin-top:4px;line-height:1.4}
+.stats .wide{grid-column:1/-1;border-left:0!important;padding-left:0!important}
+.src{font-size:11.5px;color:#9a9a9a;margin:12px 0 0}
+.cond{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.cond li{background:#f7f7f7;border-radius:12px;padding:14px 16px;font-size:14px;color:var(--ink-d2);line-height:1.6}
+.cond li b{display:block;color:var(--ink-d);font-size:15px}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{position:relative;padding:0 0 18px 42px;font-size:14px;color:var(--ink-d2);line-height:1.6}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;font-family:var(--fd);font-size:13px;color:var(--ink-d)}
+.steps li::after{content:"";position:absolute;left:8px;top:24px;bottom:2px;width:1px;background:#ddd}
+.steps li:last-child::after{display:none}
+.steps b{display:block;color:var(--ink-d);font-size:15px}
+.cta{padding:40px var(--gx) 46px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border-radius:999px;font-weight:800;font-size:16px;border:0;cursor:pointer;text-align:center;text-decoration:none}
+.btn-acc{background:var(--acc);color:#fff;box-shadow:0 8px 20px rgba(255,110,51,.28)}
+.btn-acc:hover{background:var(--acc-d)}
+.btn-line{background:#fff;color:var(--ink-d);border:1px solid #cfcfcf;margin-top:10px}
+.btn[hidden]{display:none!important}
+
+/* 7. 회신 */
+.send{background:#fff;color:var(--ink-d);border-top:1px solid #eee}
+.send .wrap{padding:56px var(--gx) 50px}
+.send h2,.faq h2{margin:0;font-size:26px;font-weight:800;letter-spacing:-.025em;line-height:1.3}
+.send .lead2{margin:10px 0 26px;color:var(--ink-d2);font-size:15px;line-height:1.7}
+.stepttl{display:flex;align-items:center;gap:10px;font-size:16.5px;font-weight:800;margin:0 0 12px;color:var(--ink-d)}
+.stepttl .n{flex:none;width:26px;height:26px;border-radius:50%;background:#111;color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+.stepttl.s{margin-top:26px}
+.opts{display:grid;gap:10px}
+.opt{position:relative;display:block;border:1.5px solid #e2e2e2;border-radius:14px;padding:16px 16px 15px 48px;cursor:pointer;background:#fff;transition:border-color .2s,background .2s}
+.opt input{position:absolute;left:16px;top:19px;width:18px;height:18px;accent-color:var(--acc);margin:0}
+.opt .tag{display:inline-block;font-size:11px;font-weight:700;color:var(--acc-d);background:var(--peach);border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.opt b{display:block;font-size:15.5px}
+.opt p{margin:2px 0 0;font-size:13.5px;color:var(--ink-d2);line-height:1.55}
+.opt:has(input:checked){border-color:var(--acc);background:#fffaf7}
+.opt:hover{border-color:var(--acc)}
+.field label{display:block;font-weight:700;font-size:14px;margin-bottom:6px}
+.field label.stepttl{display:flex;font-size:16.5px;font-weight:800;margin-bottom:12px}
+.field input,.field textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfcfcf;border-radius:10px;background:#fff;color:var(--ink-d)}
+.field input:focus,.field textarea:focus{outline:2px solid rgba(255,110,51,.45);border-color:var(--acc)}
+.field textarea{min-height:84px;resize:vertical}
+.field+.field{margin-top:14px}
+.field[hidden]{display:none}
+.more{border-top:1px solid #eee;border-bottom:1px solid #eee;padding:12px 2px;margin:14px 0 0}
+.more summary{cursor:pointer;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;min-height:30px;align-items:center}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:"+";color:var(--acc);font-size:18px}
+.more[open] summary::after{content:"\2212"}
+.more .field:first-of-type{margin-top:14px}
+.send .btn{margin-top:4px}
+.to2,.note2{text-align:center;font-size:13.5px;color:var(--ink-d2);margin:12px 0 0}
+.note2{font-size:13px}
+.lnk2{background:none;border:0;padding:6px 3px;font:inherit;font-weight:700;color:var(--ink-d);text-decoration:underline;cursor:pointer}
+.lnk2[hidden],.note2[hidden]{display:none}
+.guide{margin-top:14px;padding:14px;border-radius:12px;background:var(--peach);border:1px solid var(--peach-line);font-size:14px;line-height:1.7}
+.guide[hidden]{display:none}
+.ok{display:block;text-align:center;margin-top:8px;color:#14803C;font-weight:700;font-size:14px;min-height:1px}
+.prev{margin-top:12px;font-size:13px;color:#777;white-space:pre-wrap;background:#fff;border:1px dashed #ddd;border-radius:10px;padding:12px 14px}
+
+/* 8. 자주 묻는 질문 */
+.faq{background:#f7f7f7;color:var(--ink-d)}
+.faq .wrap{padding:52px var(--gx) 56px}
+.faq h2{margin-bottom:18px}
+.faq details{background:#fff;border:1px solid #e8e8e8;border-radius:12px;padding:0 18px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:54px;font-size:15px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-weight:700;font-size:20px;flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:0 0 16px;color:var(--ink-d2);font-size:14.5px;line-height:1.7}
+
+footer{background:#000;color:#9a9a9a;font-size:12.5px;line-height:1.8}
+footer .wrap{padding:30px var(--gx) 40px}
+footer img{height:16px;width:auto;margin-bottom:12px}
+footer b{color:#fff}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;pointer-events:none;transform:translateY(120%);transition:transform .35s ease}
+.sticky.on{transform:none}
+.sticky a{pointer-events:auto;max-width:488px;width:100%;min-height:52px;font-size:15px}
+.toast{position:fixed;left:50%;bottom:86px;transform:translateX(-50%) translateY(20px);background:#fff;color:#000;font-size:13px;font-weight:600;padding:10px 16px;border-radius:999px;opacity:0;transition:.3s;z-index:60;pointer-events:none;white-space:nowrap;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.vplay{position:absolute;inset:0;margin:auto;width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(0,0,0,.45);color:#fff;font-size:19px;padding-left:4px;cursor:pointer;z-index:4}
+.vplay[hidden]{display:none}
+
+/* 매장·크루 사진 넘기기 + 지도 */
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:10px;overflow-x:auto;padding:18px var(--gx) 2px;scroll-snap-type:x mandatory;scroll-padding-left:var(--gx);scrollbar-width:none;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{margin:0;scroll-snap-align:start;min-width:0}
+.gal .ph{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#111}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.gal figcaption b{color:#fff;margin-right:6px}
+.galnav{display:flex;justify-content:space-between;align-items:center;padding:10px var(--gx) 0}
+.swh2{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute)}
+.swh2 svg{width:14px;height:14px}
+.arr{display:flex;gap:8px}
+.arr button{width:38px;height:38px;border-radius:50%;border:1px solid #3a3a3a;background:none;color:#fff;cursor:pointer;font-size:15px}
+.arr button:hover{border-color:#fff}
+.store{margin:28px var(--gx) 0;border:1px solid #2c2c2c;border-radius:16px;overflow:hidden;background:#0c0c0c}
+.map{position:relative;aspect-ratio:16/10;background:#1a1a1a}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.2)}
+.sinfo{padding:18px 18px 18px}
+.sinfo .sk{margin:0 0 6px;font-size:10.5px;letter-spacing:.2em;color:var(--mute)}
+.sinfo b{display:block;font-size:17px}
+.sinfo .ad{margin:6px 0 0;font-size:14px;color:var(--ink2);line-height:1.6}
+.sinfo .ad span{font-size:12.5px;color:var(--mute)}
+.mlinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.mlinks a,.mlinks button{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;border:1px solid #3a3a3a;background:none;color:#eee;font-size:13px;font-weight:600;cursor:pointer}
+.mlinks a:hover,.mlinks button:hover{border-color:#fff}
+@media (min-width:1024px){
+ .gal{grid-auto-columns:calc((100% - 20px)/2.6);gap:10px;padding-top:26px}
+ .store{display:grid;grid-template-columns:1.5fr 1fr;margin-top:44px}
+ .map{aspect-ratio:auto;min-height:320px}
+ .sinfo{padding:32px 30px;align-self:center}
+ .sinfo b{font-size:22px}.sinfo .ad{font-size:15.5px}
+}
+
+/* ===== PC 버전 (1024px 이상) ===== */
+@media (min-width:1024px){
+ :root{--gx:0px}
+ body{background:#000;font-size:16px}
+ .page{max-width:none;box-shadow:none}
+ .wrap{max-width:1120px;margin:0 auto;padding-left:40px;padding-right:40px}
+ .topbar .wrap{height:60px;padding-left:40px;padding-right:40px}
+ .topbar .mark{font-size:15px}
+ .ribbon .wrap{padding-top:12px;padding-bottom:12px;font-size:13.5px;padding-left:40px;padding-right:40px}
+ .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:80px;padding-bottom:90px;padding-left:40px;padding-right:40px}
+ .hero h1{font-size:58px;line-height:1.2}
+ .hero .sub{font-size:18px;max-width:520px;margin-top:22px}
+ .hero .hcta{display:inline-flex;width:auto;padding:0 34px;margin-top:34px;min-height:58px}
+ .stage{margin:0 auto;width:300px;max-width:none}
+ .chip{padding:11px 16px;font-size:12.5px}
+ .chip b{font-size:19px}
+ .chip.c1{left:-46%}.chip.c2{right:-40%}.chip.c3{left:-40%}
+ .down{display:none}
+ .tabs .wrap{max-width:760px}
+ .tabs a{font-size:15px;height:56px}
+ .sec{padding-bottom:96px}
+ .sec .hd{padding-top:96px;padding-bottom:28px}
+ .sec .num{font-size:96px}
+ .sec .hd .t .disp{font-size:34px}
+ .sec .hd .t small{font-size:14px}
+ .sec .intro{font-size:18px;max-width:760px}
+ .tp{max-width:760px;margin-top:44px;padding:20px 22px}
+ .tp b{font-size:17px}.tp p{font-size:14.5px}
+ /* 진열 2×2 */
+ .mods{grid-template-columns:1fr 1fr;gap:56px 32px;padding-top:44px}
+ .mod .mt{font-size:21px}
+ .mc{aspect-ratio:4/5.2}
+ .sl{grid-auto-columns:30%}
+ .band span{font-size:26px}
+ /* 활동 기록: 이미지와 글 좌우 배치 */
+ .ab{grid-template-columns:1.25fr 1fr;grid-template-areas:"fig q" "fig body";grid-template-rows:auto 1fr;column-gap:56px;padding-top:80px;align-items:start}
+ .ab:nth-of-type(2n){grid-template-columns:1fr 1.25fr;grid-template-areas:"q fig" "body fig"}
+ .ab .q{font-size:24px;padding-top:24px}
+ .ab p{font-size:16px;padding-top:12px}
+ .dl li{font-size:15px}
+ .anum strong{font-size:28px}
+ .ab.full .q{padding-top:0}
+ .crew img{height:280px}
+ /* 유튜브 3열 */
+ .yt{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;gap:28px;padding-top:40px;cursor:auto}
+ .swh{display:none}
+ .yi .cp{font-size:16px}
+ .ynum{max-width:760px;margin-top:44px}
+ .ynum strong{font-size:28px}
+ /* 제안 */
+ .join .top .wrap{padding-top:96px;padding-bottom:64px}
+ .join h2{font-size:44px}
+ .join .top p{font-size:18px;max-width:720px}
+ .join .blk{padding-top:72px}
+ .join .blk h3{font-size:24px;margin-bottom:22px}
+ .three{grid-template-columns:repeat(3,1fr);gap:16px}
+ .three .it{flex-direction:column;padding:24px}
+ .stats{grid-template-columns:repeat(4,1fr)}
+ .stats div{padding:22px 16px!important;border-left:1px solid #e6e6e6}
+ .stats div:nth-child(4n+1){border-left:0;padding-left:0!important}
+ .stats strong{font-size:30px}
+ .cond{grid-template-columns:1fr 1fr;gap:16px}
+ .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+ .steps li{padding:34px 0 0;border-top:2px solid var(--ink-d)}
+ .steps li::before{top:10px}
+ .steps li::after{display:none}
+ .cta{display:flex;gap:12px;justify-content:center;padding-top:64px;padding-bottom:80px}
+ .cta .btn{width:300px;margin:0}
+ .send .wrap,.faq .wrap{max-width:820px}
+ .send .wrap{padding-top:96px;padding-bottom:80px}
+ .faq .wrap{padding-top:80px;padding-bottom:96px}
+ .send h2,.faq h2{font-size:36px}
+ .opts{grid-template-columns:1fr 1fr}
+ footer .wrap{padding-top:40px;padding-bottom:50px}
+ .sticky{display:none}
+}
+.no-js .rv,.no-js [class*="mo-"],.no-js [class*="mo-"] img{opacity:1!important;transform:none!important;clip-path:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv,[class*="mo-"],[class*="mo-"] img{opacity:1!important;transform:none!important;clip-path:none!important}}
+</style>
+</head>
+<body class="no-js">
+<div class="page">
+
+<!-- 0. 상단 바 -->
+<div class="topbar"><div class="wrap">
+ <span class="mark">THERES<i>PARTNER</i></span>
+ <button class="share" id="share" type="button" aria-label="페이지 주소 복사"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>주소 복사</button>
+</div></div>
+<div class="ribbon"><div class="wrap" id="ribbon"><b>데얼스 입점 제안</b> · 입점 브랜드가 데얼스에서 소개되는 방식을 실제 화면으로 보여드립니다</div></div>
+
+<!-- 1. 히어로 -->
+<header class="hero" id="top"><div class="wrap">
+ <div class="htx">
+  <p class="kicker">Theres Partner Proposal</p>
+  <h1>데얼스에 입점하면,<br><span class="silver">브랜드가 이렇게</span><br>소개됩니다</h1>
+  <p class="sub">앱 메인 진열, 활동 기록, 유튜브 콘텐츠까지. 실제 데얼스 화면으로 보여드립니다.</p>
+  <a class="btn btn-acc hcta" href="#send">10분 통화 요청하기</a>
+ </div>
+ <div class="stage">
+  <div class="phone"><div class="scr">
+   <img src="media/hero_app.jpg" alt="">
+   <video class="lv" data-src="media/hero_app.mp4" poster="media/hero_app.jpg" muted playsinline loop preload="none" aria-label="데얼스 앱 화면 녹화 영상"></video>
+  </div></div>
+  <div class="chip c1"><b>170여 개</b>입점 아웃도어 브랜드</div>
+  <div class="chip c2"><b>약 3,300명</b>주간 활동 기록 사용자</div>
+  <div class="chip c3"><b>1억 2백만</b>유튜브 누적 조회수</div>
+ </div>
+ <div class="down"><a href="#display" aria-label="아래로"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a></div>
+</div></header>
+
+<!-- 2. 고정 탭 -->
+<nav class="tabs" aria-label="구간 이동"><div class="wrap">
+ <a href="#display" data-t="display" class="on">진열</a>
+ <a href="#activity" data-t="activity">활동 기록</a>
+ <a href="#content" data-t="content">콘텐츠</a>
+ <a href="#join" data-t="join">입점 제안</a>
+</div></nav>
+
+<main>
+<!-- 3. 앱 메인 진열 예시 -->
+<section class="sec" id="display" aria-labelledby="s1"><div class="wrap">
+ <div class="hd rv"><span class="num silver">01</span><div class="t"><div class="disp" id="s1">Display</div><small>앱 메인 브랜드 진열 예시</small></div></div>
+ <p class="intro rv">데얼스 앱 메인에서 <b>브랜드 필름과 상품을 한 모듈로</b> 진열합니다. 실제 앱에 진열된 브랜드 4곳의 화면을 옮겨 왔습니다.</p>
+ <div class="mods" id="mods"></div>
+ <div class="tp rv">
+  <div class="lb"><span>Theres Point 01</span><span>App · Web 전 지면 노출</span></div>
+  <b>입점하면 상품이 데얼스 App·Web 전 지면에 올라갑니다</b>
+  <p>브랜드 필름이 있으면 이렇게 <em>앱 메인 진열 모듈</em>로 브랜드와 상품을 함께 보여 드릴 수 있습니다. 상단 배너와 앱 푸시로도 브랜드를 소개합니다.</p>
+ </div>
+</div></section>
+
+<div class="band marq" aria-hidden="true"><div class="tr" id="bandTr"></div><div class="tr" id="bandTr2"></div></div>
+
+<!-- 4. 활동 기록 -->
+<section class="sec" id="activity" aria-labelledby="s2"><div class="wrap">
+ <div class="hd rv"><span class="num silver">02</span><div class="t"><div class="disp" id="s2">Activity</div><small>활동 기록 → 포인트 → 구매</small></div></div>
+ <p class="intro rv">데얼스는 캠핑·사이클링·러닝·등산 등 <b>아웃도어 활동을 기록하면 포인트가 쌓이고</b>, 그 포인트가 상품 구매로 이어지는 아웃도어 리워드 커머스입니다.</p>
+
+ <div class="ab">
+  <h3 class="q rv"><i>01</i><span>활동을 기록하면, <em>포인트가 쌓입니다</em></span></h3>
+  <div class="fig mo-rise"><img src="img/act_point.webp" alt="데얼스 앱 피드, 랭킹, 포인트 지급 화면" loading="lazy"></div>
+  <div class="body"><p class="rv">러닝 5km 기록 시 250P 적립(월 최대 10,000P). 쌓인 포인트는 <b>다시 상품 구매로 이어집니다.</b><br>즉, <em>활동할수록 구매가 일어나는 구조</em>입니다.</p></div>
+ </div>
+
+ <div class="ab">
+  <h3 class="q rv"><i>02</i><span>데얼스에는 <em>"진짜 아웃도어 사용자"</em>가 모이고 있습니다</span></h3>
+  <div class="fig mo-wipe"><img src="img/act_graph.webp" alt="매주 누적 활동 거리 3.4만 km, 주간 활동 기록 사용자 약 3,300명, 활동 기록 사용자 구매 전환율 4.7배 그래프" loading="lazy"></div>
+  <div class="body anum rv">
+   <div><span>매주 누적 활동 거리</span><strong class="cnt" data-to="3.4" data-dec="1" data-suf="만 km">3.4만 km</strong></div>
+   <div><span>주간 활동 기록을 남긴 사용자</span><strong class="cnt" data-to="3300" data-dec="0" data-pre="약 " data-suf="명">약 3,300명</strong></div>
+   <div><span>일반 사용자 대비 활동 기록 사용자 구매 전환율</span><strong class="cnt" data-to="4.7" data-dec="1" data-suf="배">4.7배</strong></div>
+  </div>
+ </div>
+
+ <div class="ab">
+  <h3 class="q rv"><i>03</i><span><em>가민·애플워치·삼성헬스</em>의 기록도, 그대로 쌓입니다</span></h3>
+  <div class="fig mo-zoom"><img src="img/act_device.webp" alt="가민 Connect IQ, 삼성 헬스, 애플 피트니스 연동 기기" loading="lazy"></div>
+  <ul class="body dl rv">
+   <li>가민·애플워치·삼성헬스 기록도 <b>똑같이 포인트로 적립</b></li>
+   <li>이미 장비에 진심인 <b>코어 사용자들의 기록</b></li>
+   <li>제3자 기기로 측정된, <b>신뢰도 높은 수치</b></li>
+  </ul>
+ </div>
+
+ <div class="ab">
+  <h3 class="q rv"><i>04</i><span>그 순환의 마지막 고리, <em>귀사의 "제품"</em>입니다</span></h3>
+  <div class="fig mo-pan"><img src="img/act_commerce.webp" alt="활동 기록 화면에 연결된 추천 상품" loading="lazy"></div>
+  <div class="body"><p class="rv">활동 기록 안에 <b>'추천 상품'을 자연스럽게 연결</b>해 포인트 사용을 유도합니다. 활동 기록에 제품을 태그하는 기능으로 귀사의 제품을 관련 상품으로 연계할 수 있습니다. <em>"직접 써 보며 검증한 제품"</em>이라는 맥락 위에서, 배너 광고와는 다른 방식으로 발견됩니다.</p></div>
+ </div>
+
+ <div class="ab full">
+  <h3 class="q rv"><i>05</i><span>온라인을 넘어 <em>오프라인 매장 · 크루</em>까지</span></h3>
+  <p class="rv" style="padding-top:0">신사동 가로수길 <b>키네틱웍스 매장</b>에서는 러닝 크루와 라이딩 크루가 <b>매달 4회 이상 정기적으로</b> 운영됩니다.</p>
+ </div>
+ <div class="gal dragx rv" id="gal" aria-label="키네틱웍스 매장과 크루 사진, 옆으로 넘겨 보기"></div>
+ <div class="galnav"><span class="swh2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>옆으로 넘겨 보기</span><span class="arr"><button type="button" id="galPrev" aria-label="이전 사진">&#8592;</button><button type="button" id="galNext" aria-label="다음 사진">&#8594;</button></span></div>
+ <div class="ab full" style="padding-top:6px">
+  <ul class="dl rv">
+   <li>아미노바이탈·건투·니즈 등 <b>제품 협찬</b></li>
+   <li>크루원의 착용·사용 모습이 <b>개인 SNS와 활동 기록에 자연스럽게 노출</b></li>
+  </ul>
+ </div>
+ <div class="store rv">
+  <div class="map"><iframe title="키네틱웍스 매장 위치 지도" data-src="https://maps.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%95%95%EA%B5%AC%EC%A0%95%EB%A1%9C2%EA%B8%B8%206&amp;z=17&amp;hl=ko&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  <div class="sinfo">
+   <p class="sk">KINETICWORKS STORE</p>
+   <b>키네틱웍스 매장</b>
+   <p class="ad">서울특별시 강남구 압구정로2길 6 1층 109호<br><span>신사동 가로수길 인근</span></p>
+   <div class="mlinks"><a href="https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%95%95%EA%B5%AC%EC%A0%95%EB%A1%9C2%EA%B8%B8%206" target="_blank" rel="noopener">네이버 지도</a><a href="https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC%20%EC%95%95%EA%B5%AC%EC%A0%95%EB%A1%9C2%EA%B8%B8%206" target="_blank" rel="noopener">카카오맵</a><button type="button" id="copyStore">주소 복사</button></div>
+  </div>
+ </div>
+</div></section>
+
+<!-- 5. 유튜브 콘텐츠 -->
+<section class="sec" id="content" aria-labelledby="s3"><div class="wrap">
+ <div class="hd rv"><span class="num silver">03</span><div class="t"><div class="disp" id="s3">Content</div><small>유튜브 '데얼스 아웃도어'</small></div></div>
+ <p class="intro rv">구독자 5.09만 명의 데얼스 유튜브에서 <b>상품을 콘텐츠로 먼저</b> 보여 줍니다. 콘텐츠에 상품을 태깅해 데얼스 상품 상세로 바로 이어집니다.</p>
+ <div class="yt dragx" id="yt" aria-label="유튜브 숏폼, 옆으로 넘겨 보기"></div>
+ <p class="swh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>옆으로 넘겨 보기</p>
+ <div class="ynum rv">
+  <div><strong>1억 2백만</strong><span>누적 조회수</span></div>
+  <div><strong>5.09만</strong><span>구독자</span></div>
+  <div><strong>44만 회</strong><span>채널 평균 주간 조회</span></div>
+ </div>
+ <div class="tp rv">
+  <div class="lb"><span>Theres Point 02</span><span>콘텐츠 커머스</span></div>
+  <b>유튜브·SNS 콘텐츠 속 상품이 데얼스 상품 상세로 바로 이어집니다</b>
+  <p>브랜디드 콘텐츠와 PPL을 기획하고, 콘텐츠마다 <em>상품을 태깅</em>합니다.</p>
+ </div>
+</div></section>
+</main>
+
+<!-- 6. 제안 구간 -->
+<section class="join" id="join" aria-labelledby="joinh">
+ <div class="top"><div class="wrap">
+  <img class="logo" src="theres_logo_dark.png" alt="Theres 데얼스">
+  <p class="k">데얼스 입점 제안</p>
+  <h2 id="joinh"><span id="joinBrand">귀사 브랜드</span>도<br>이렇게 소개됩니다</h2>
+  <p>지금 보신 앱 메인 진열, 활동 기록, 콘텐츠가 데얼스가 입점 브랜드를 소개하는 방식입니다. 입점비와 광고비 없이, 판매 수수료 하나로 시작하실 수 있습니다.</p>
+ </div></div>
+ <div class="wrap">
+ <div class="blk">
+  <h3>데얼스에서 이루어지는 것 3가지</h3>
+  <div class="three">
+   <div class="it"><span class="n">1</span><div><b>브랜드 집중 페이지</b><p>브랜드 전용 페이지와 상단 배너, 앱 푸시로 브랜드와 상품을 소개합니다. 입점 즉시 App·Web 전 지면에 상품이 노출됩니다.</p></div></div>
+   <div class="it"><span class="n">2</span><div><b>콘텐츠 · 커뮤니티 노출</b><p>유튜브·인스타그램 콘텐츠에 상품을 태깅하고, 활동 기록 커뮤니티와 크루에서 브랜드 경험이 공유됩니다.</p><small>신사동 오프라인 스토어와 사이클링·러닝 크루는 키네틱웍스가 운영합니다.</small></div></div>
+   <div class="it"><span class="n">3</span><div><b>사방넷 연동 판매</b><p>사방넷을 쓰고 계시면 추가 인력 없이 연동 후 바로 판매를 시작할 수 있습니다. 다른 통합 관리 서비스도 연동을 검토합니다.</p></div></div>
+  </div>
+ </div>
+ <div class="blk">
+  <h3>숫자로 보는 데얼스</h3>
+  <div class="stats" id="stats"></div>
+  <p class="src" id="statSrc"></p>
+ </div>
+ <div class="blk">
+  <h3>입점 조건</h3>
+  <ul class="cond">
+   <li><b>입점비 · 광고비 0원</b>표준 판매 수수료 하나로 운영합니다. (수수료는 변동될 수 있습니다)</li>
+   <li><b>익월 10일 이내 정산</b>월 마감 후 정산하고, 전용 대시보드를 제공합니다.</li>
+  </ul>
+ </div>
+ <div class="blk">
+  <h3>입점은 이렇게 진행됩니다</h3>
+  <ol class="steps">
+   <li><b>회신 · 10분 통화</b>아래에서 메일을 보내 주시면 통화 시간을 맞춰 연락드립니다.</li>
+   <li><b>사방넷 연동 · 상품 등록</b>사방넷 사용 중이면 연동 후 바로 판매를 시작합니다.</li>
+   <li><b>App · Web 전 지면 노출</b>입점과 동시에 데얼스 전 지면에 상품이 올라갑니다.</li>
+   <li><b>브랜드 집중 페이지 · 콘텐츠 협업 논의</b>브랜드 소개와 콘텐츠 협업을 함께 계획합니다.</li>
+  </ol>
+ </div>
+ <div class="cta">
+  <a class="btn btn-acc" href="#send">10분 통화 요청하기</a>
+  <a class="btn btn-line" id="pdfBtn" href="#" target="_blank" rel="noopener">협업 제안서 보기</a>
+ </div>
+ </div>
+</section>
+
+<!-- 7. 회신 -->
+<section class="send" id="send" aria-labelledby="sendh"><div class="wrap">
+ <h2 id="sendh">회신은 1분이면 끝납니다</h2>
+ <p class="lead2">방식을 고르고 회사명만 적으면 메일 작성창이 채워진 상태로 열립니다.</p>
+ <h3 class="stepttl"><span class="n">1</span>방식 선택</h3>
+ <div class="opts" role="radiogroup" aria-label="회신 방식">
+  <label class="opt"><input type="radio" name="mode" value="call" checked><span class="tag">가장 빠름</span><b>10분 통화 요청</b><p>편한 시간을 적어 주시면 맞춰서 연락드립니다.</p></label>
+  <label class="opt"><input type="radio" name="mode" value="info"><span class="tag">부담 없이</span><b>메일로 자료 먼저 받기</b><p>입점 조건과 진행 방식을 메일로 먼저 보내 드립니다.</p></label>
+ </div>
+ <div class="field" style="margin-top:26px"><label for="co" class="stepttl"><span class="n">2</span>회사명 (또는 브랜드명)</label><input type="text" id="co" autocomplete="organization" placeholder="회사명을 입력해 주세요" maxlength="60"></div>
+ <details class="more"><summary>담당자 · 연락 가능 시간 적기 (선택)</summary>
+  <div class="field"><label for="nm">담당자 성함</label><input type="text" id="nm" autocomplete="name" maxlength="40"></div>
+  <div class="field"><label for="ct">연락처 (전화 또는 메일)</label><input type="text" id="ct" maxlength="80"></div>
+  <div class="field" id="tmf"><label for="tm">통화 가능한 시간</label><input type="text" id="tm" placeholder="예: 평일 오후 2~5시" maxlength="80"></div>
+  <div class="field"><label for="memo">문의 내용</label><textarea id="memo" placeholder="궁금한 점이 있으면 적어 주세요" maxlength="1000"></textarea></div>
+ </details>
+ <h3 class="stepttl s"><span class="n">3</span>메일 보내기</h3>
+ <a class="btn btn-acc" id="mailto" href="#">메일 보내기</a>
+ <a class="btn btn-acc" id="ext" href="#" hidden>기본 브라우저에서 메일 보내기</a>
+ <p class="note2" id="kknote" hidden>카카오톡에서는 메일 앱이 열리지 않습니다. 입력하신 내용 그대로 기본 브라우저로 이동합니다.</p>
+ <p class="to2">받는 사람 <b id="toAddr"></b> <button class="lnk2" id="copyaddr" type="button">복사</button></p>
+ <p class="note2">작성창이 안 열리나요? <button class="lnk2" id="copy" type="button">메일 내용 복사</button> <a class="lnk2" id="gmail" href="#" target="_blank" rel="noopener">Gmail로 열기</a></p>
+ <div class="guide" id="guide" hidden><b>메일 앱이 열렸나요?</b> 열리지 않았다면 두 단계로 보내 주세요.<br>1. <b>메일 내용 복사</b> 누르기<br>2. 메일 앱에 붙여넣어 <b id="toAddr2"></b>로 보내기</div>
+ <span class="ok" id="ok" role="status"></span>
+ <details class="more"><summary>보낼 메일 내용 미리보기</summary><div class="prev" id="prev"></div></details>
+</div></section>
+
+<!-- 8. 자주 묻는 질문 -->
+<section class="faq" aria-labelledby="faqh"><div class="wrap">
+ <h2 id="faqh">자주 묻는 질문</h2>
+ <details><summary>입점비나 광고비가 있나요?</summary><p>없습니다. 입점비와 광고비 없이 표준 판매 수수료 하나로 운영합니다. 수수료율은 변동될 수 있어 통화에서 자세히 안내드립니다.</p></details>
+ <details><summary>정산은 언제 되나요?</summary><p>월 마감 후 익월 10일 이내에 정산합니다. 판매 현황은 전용 대시보드로 확인하실 수 있습니다.</p></details>
+ <details><summary>상품 등록은 어떻게 하나요?</summary><p>사방넷을 쓰고 계시면 추가 인력 없이 연동 후 바로 판매를 시작할 수 있습니다. 다른 통합 관리 서비스는 연동을 검토하고, 맞는 등록 방법을 통화에서 안내드립니다.</p></details>
+ <details><summary>입점하면 상품은 어디에 노출되나요?</summary><p>입점과 동시에 데얼스 App·Web 전 지면에 상품이 올라갑니다. 브랜드 필름이 있으면 위에서 보신 앱 메인 진열 모듈로도 소개할 수 있습니다.</p></details>
+ <details><summary>브랜드 필름이 꼭 있어야 하나요?</summary><p>없어도 입점과 판매에는 문제가 없습니다. 있으면 앱 메인 진열에서 브랜드를 더 잘 보여 드릴 수 있어, 가지고 계신 영상이 있다면 함께 보내 주시면 좋습니다.</p></details>
+ <details><summary>활동 기록 포인트는 판매와 어떤 관계가 있나요?</summary><p>사용자가 활동을 기록하면 포인트가 쌓이고, 그 포인트가 상품 구매로 이어집니다. 활동 기록 사용자의 구매 전환율은 일반 사용자의 4.7배입니다. 활동 기록에 연결된 추천 상품으로도 귀사의 제품이 노출될 수 있습니다.</p></details>
+ <details><summary>통화 전에 자료를 먼저 볼 수 있나요?</summary><p>네. 위의 <b>협업 제안서 보기</b>에서 서비스 소개와 협업 방식을 보실 수 있고, 회신 방식에서 <b>메일로 자료 먼저 받기</b>를 고르시면 메일로 안내드립니다.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+ <img src="theres_logo.png" alt="Theres">
+ <div><b id="ftName"></b> · <span id="ftMail"></span><span id="ftPhone"></span></div>
+ <div id="ftAddr"></div>
+ <div>Copyright &copy; 2026 Theres Inc. All rights reserved</div>
+</div></footer>
+</div>
+
+<div class="sticky" id="sticky"><a class="btn btn-acc" href="#send" id="stk">10분 통화 요청하기</a></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===================== CONFIG ===================== */
+const CONFIG = {
+  // 출처: Theres 서비스 소개 및 협업 제안서 v9.0 (2026.11) — 사용 승인됨. 브랜드 수·SKU는 2026-12-11 사용자 최신값
+  stats: [
+    { v: '170여 개', k: '입점 아웃도어 브랜드' },
+    { v: '5,500+', k: '운영 SKU' },
+    { v: '1억 2백만', k: '유튜브 누적 조회수' },
+    { v: '5.09만', k: '유튜브 구독자' },
+    { v: '약 3,300명', k: '주간 활동 기록 사용자' },
+    { v: '4.7배', k: '활동 기록 사용자 구매 전환율 (일반 사용자 대비)' },
+    { v: '44만 회', k: '채널 평균 주간 조회수' },
+    { v: '3.4만 km', k: '매주 누적 활동 거리' },
+    { v: 'Google Play', k: "2023 '올해를 빛낸 앱' 선정", wide: true },
+  ],
+  statSource: '출처: 데얼스 서비스 소개 및 협업 제안서 v9.0 (2026.11), 브랜드 수·SKU는 2026.12 기준',
+  proposalUrl: 'https://drive.google.com/file/d/12vrfiXe8hRIIdxwijih9q9L5zm8Amjbp/view?usp=sharing',
+  contact: { name: '데얼스 MD 백동원', email: 'biz@theres.co', phone: '', address: '서울특별시 강남구 도산대로1길 70, 2층' },
+  shorts: [
+    { id: 'f-JrUQ5ZHkI', title: '그동안 나만 이거 모르고 러닝했나', src: 'media/yt_running.mp4', poster: 'media/yt_running.jpg' },
+    { id: 'g0z4NhE8VdA', title: '산책을 하루에 3번이나 하는 이유', src: 'media/yt_walk.mp4', poster: 'media/yt_walk.jpg' },
+    { id: 'eSaI5dD32gI', title: '당신은 사면 안되는 백팩', src: 'media/yt_backpack.mp4', poster: 'media/yt_backpack.jpg' },
+  ],
+  gallery: [
+    ['store_ext', '매장', '신사동 가로수길 키네틱웍스 외관'], ['store_in1', '매장', '사이클링·러닝·등산 브랜드 편집샵'],
+    ['crew_run1', '러닝 크루', '매장에서 출발하는 정기 러닝'], ['store_in2', '매장', '카페 드 사이클리스트 등 프리미엄 브랜드'],
+    ['crew_ride1', '라이딩 크루', '매장 앞에서 출발하는 라이딩'], ['store_table', '매장', '크루와 고객이 모이는 공간'],
+    ['crew_run2', '러닝 크루', '페이스별 그룹 러닝'], ['store_in3', '매장', '브랜드별 진열'],
+    ['crew_ride2', '라이딩 크루', '한강 라이딩'], ['store_terrace', '매장', '라이딩 후 모이는 야외 테라스'], ['crew_run3', '러닝 크루', '한강 러닝'],
+  ],
+  band: ['THERES OUTDOOR', '170+ BRANDS', 'DISPLAY', 'ACTIVITY', 'CONTENT'],
+};
+/* 진열 예시 데이터: scripts/build.py가 아래 블록을 다시 쓴다 (data/brands.json) */
+const BRANDS = /*BRANDS*/[{"id":"mukboots","title":"기능성 트래킹 기어","brand":"먹부츠","tag":"25th Anniversary","logo":"img/logo_mukboots.webp","video":"media/film_mukboots.mp4","poster":"media/film_mukboots.jpg","items":[{"name":"먹부츠 남성 아틱 아이스 미드 블랙 MUK-AVMVA000-BLK","price":299000,"img":"img/b_mukboots_00.webp"},{"name":"먹부츠 여성 오리지날 앵클 부츠 브라운 MUK-OAW900-BRO","price":189000,"img":"img/b_mukboots_01.webp"},{"name":"먹부츠 남성 먹스터 라이트 클로그 브라운 MUK-MLC901-BRO","price":79000,"img":"img/b_mukboots_02.webp"},{"name":"먹부츠 남성 우디 앵글 부츠 브라운 MUK-WDSA900-BRO","price":195000,"img":"img/b_mukboots_03.webp"},{"name":"먹부츠 여성 아틱 아이스 미드 블랙 MUK-ASVMA404-BLK","price":299000,"img":"img/b_mukboots_04.webp"},{"name":"먹부츠 여성 먹스터 라이트 클로그 그린 MUK-MLCW300-GRE","price":79000,"img":"img/b_mukboots_05.webp"},{"name":"먹부츠 남성 먹스터 라이트 클로그 블랙 MUK-MLC000-BLK","price":79000,"img":"img/b_mukboots_06.webp"},{"name":"먹부츠 여성 먹스터 라이트 클로그 라이트 그레이 MUK-MLCW1FLR-WHT","price":89000,"img":"img/b_mukboots_07.webp"},{"name":"먹부츠 여성 오리지날 앵클 부츠 블랙 MUK-OAW000-BLK","price":189000,"img":"img/b_mukboots_08.webp"},{"name":"먹부츠 남성 우디 앵글 부츠 블랙 MUK-WDSA001-BLK","price":195000,"img":"img/b_mukboots_09.webp"}]},{"id":"matador","title":"수납이 고민이신가요?","brand":"마타도르","tag":"Shop all","logo":"img/logo_matador.webp","video":"media/film_matador.mp4","poster":"media/film_matador.jpg","items":[{"name":"[마타도르] 기어 큐브 세트 V2 여행용 전자기기 케이블 장비 수납 정리 파우치","price":105000,"img":"img/b_matador_00.webp"},{"name":"[마타도르] 플랫팩 워터프루프 토일레트리 케이스 V2 방수 여행용 세면 파우치","price":49000,"img":"img/b_matador_01.webp"},{"name":"[마타도르] 스피드 스태쉬 V2 백팩 숄더스트랩 휴대폰 수납 파우치 여행 액세서리","price":62000,"img":"img/b_matador_02.webp"},{"name":"[마타도르] 패커블 런드리 백 빨래가방 세탁가방 여행 캠핑 세탁물 보관 파우치","price":59000,"img":"img/b_matador_03.webp"},{"name":"[마타도르] 블랙아웃 슬립 마스크 수면 안대 + 귀마개 세트 여행 캠핑 비행기 낮잠 편안한수면","price":49000,"img":"img/b_matador_04.webp"},{"name":"[마타도르] 나노드라이 패커블 비치 타월 속건 경량 휴대용 여행 물놀이 수건","price":69000,"img":"img/b_matador_05.webp"},{"name":"[마타도르] 플랫팩 지퍼 토일레트리 케이스 V2 여행용 세면도구 수납 파우치","price":42000,"img":"img/b_matador_06.webp"},{"name":"[마타도르] 울트라라이트 트래블 타월 스몰 초경량 속건 여행 등산 러닝 수영","price":37000,"img":"img/b_matador_07.webp"},{"name":"[마타도르] 나노드라이 트렉 타월 스몰 속건 경량 휴대용 아웃도어 여행 수건","price":37000,"img":"img/b_matador_08.webp"},{"name":"[마타도르] 여행용 치약튜브 2팩 휴대용 소분용기 기내반입 리필튜브","price":22000,"img":"img/b_matador_09.webp"}]},{"id":"igpsport","title":"감각적 사이클링 기어","brand":"아이지피스포츠","tag":"Shop all","logo":"img/logo_igpsport.webp","video":"media/film_igpsport.mp4","poster":"media/film_igpsport.jpg","items":[{"name":"iGPSPORT VS1800S 스마트 자전거 라이트 전조등 1800 루멘","price":126000,"img":"img/b_igpsport_00.webp"},{"name":"iGPSPORT BSC200Pro 터치스크린 자전거 GPS 네비게이션 속도계","price":125000,"img":"img/b_igpsport_01.webp"},{"name":"iGPSPORT 베런 VeRun 러닝 스마트워치 그레이, 41mm","price":320000,"img":"img/b_igpsport_02.webp"},{"name":"iGPSPORT VS500 스마트 자전거 라이트 전조등 500 루멘","price":49000,"img":"img/b_igpsport_03.webp"},{"name":"iGPSPORT M80 아웃 프론트 바이크 마운트 / 사이클링 컴퓨터 마운트 / 가민","price":14000,"img":"img/b_igpsport_04.webp"},{"name":"iGPSPORT 자전거 바이크 거치대 용품 마운트 안장 레일 마운트 M30S","price":16000,"img":"img/b_igpsport_05.webp"},{"name":"iGPSPORT S82 고프로 GoPro & 자전거라이트 유니버셜 마운트","price":10000,"img":"img/b_igpsport_06.webp"},{"name":"iGPSPORT BSC100S 실리콘 케이스","price":9000,"img":"img/b_igpsport_07.webp"},{"name":"iGPSPORT 속도계 분실 방지 스트랩 끈","price":6800,"img":"img/b_igpsport_08.webp"}]},{"id":"tailhi","title":"반려견과 함께 걷는 아웃도어","brand":"테일하이","tag":"Shop all","logo":null,"video":"media/film_tailhi.mp4","poster":"media/film_tailhi.jpg","items":[{"name":"[테일하이] 플리스 워머 패딩 리:본 피넛 옐로우","price":85000,"img":"img/b_tailhi_00.webp"},{"name":"[테일하이] 올웨더패딩 2.0 레이캬비크 블루","price":110000,"img":"img/b_tailhi_01.webp"},{"name":"[테일하이] Go2 플리스 히터 탑 -  라임 그린","price":70000,"img":"img/b_tailhi_02.webp"},{"name":"[테일하이] Go2 쿨링 가드 탑 멀베리 퍼플","price":58000,"img":"img/b_tailhi_03.webp"},{"name":"[테일하이] 안티-버그 액티브 수트 만다린 오렌지","price":80000,"img":"img/b_tailhi_04.webp"},{"name":"[테일하이] 안티-버그 액티브 수트 라벤더 퍼플","price":80000,"img":"img/b_tailhi_05.webp"},{"name":"[테일하이] Go2 레인 코트 베리 퍼플","price":75000,"img":"img/b_tailhi_06.webp"},{"name":"[테일하이] 올웨더패딩 2.0 바하마 핑크","price":110000,"img":"img/b_tailhi_07.webp"},{"name":"[테일하이] 매너 핸들 3.0","price":25000,"img":"img/b_tailhi_08.webp"},{"name":"[테일하이] 슬립온 로프 리드줄","price":45000,"img":"img/b_tailhi_09.webp"}]}]/*END_BRANDS*/;
+/* ================================================== */
+
+document.body.classList.remove('no-js');
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+const won = (n) => n.toLocaleString('ko-KR') + '원';
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>';
+const Q = new URLSearchParams(location.search);
+const clean = (v, n) => (v || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, n);
+
+/* 수신 브랜드 치환 (?to=브랜드명) — textContent로만, 40자 제한 */
+const BRAND = clean(Q.get('to'), 40);
+if (BRAND) {
+  $('joinBrand').textContent = BRAND;
+  const r = $('ribbon'); r.textContent = '';
+  r.append(el('b', null, BRAND + ' 담당자님께'), document.createTextNode(' · 입점 브랜드가 데얼스에서 소개되는 방식을 실제 화면으로 보여드립니다'));
+}
+
+/* 영상 공통 */
+function videoBox(src, poster, label) {
+  const f = document.createDocumentFragment();
+  const p = el('img', 'pst'); p.src = poster; p.alt = ''; p.loading = 'lazy'; f.append(p);
+  const v = el('video', 'lv'); v.dataset.src = src; v.poster = poster; v.muted = true; v.loop = true; v.playsInline = true;
+  v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); v.preload = 'none'; v.setAttribute('aria-label', label); f.append(v);
+  return f;
+}
+
+/* 앱 메인 진열 모듈 */
+BRANDS.forEach((b) => {
+  const m = el('article', 'mod rv');
+  const t = el('h3', 'mt'); t.append(b.title); t.insertAdjacentHTML('beforeend', CHEV); m.append(t);
+  const c = el('div', 'mc'); c.append(videoBox(b.video, b.poster, b.brand + ' 브랜드 필름'));
+  const lg = el('div', 'lg');
+  if (b.logo) { const i = el('img'); i.src = b.logo; i.alt = b.brand + ' 로고'; i.loading = 'lazy'; lg.append(i); } else lg.append(el('b', null, b.brand));
+  c.append(lg);
+  const bw = el('div', 'bw');
+  const inf = el('div', 'inf'); const s = el('span'); s.append(b.brand, el('i', null, '·'), b.tag); inf.append(s);
+  const va = el('button', 'va'); va.type = 'button'; va.dataset.demo = '1'; va.append('전체보기'); va.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg>'); inf.append(va);
+  bw.append(inf);
+  const sl = el('div', 'sl dragx'); sl.setAttribute('aria-label', b.brand + ' 상품, 옆으로 넘겨 보기');
+  b.items.forEach((p) => {
+    const a = el('a', 'pc'); a.href = '#'; a.dataset.demo = '1'; a.draggable = false;
+    const th = el('div', 'th'); const im = el('img'); im.src = p.img; im.alt = p.name; im.loading = 'lazy'; im.decoding = 'async'; im.draggable = false; th.append(im);
+    a.append(th, el('div', 'nm', p.name), el('div', 'pr', won(p.price)));
+    sl.append(a);
+  });
+  bw.append(sl); c.append(bw); m.append(c);
+  $('mods').append(m);
+});
+document.addEventListener('click', (e) => {
+  if (e.target.closest('[data-demo]')) { e.preventDefault(); toast('실제 데얼스 앱 진열을 옮긴 예시 화면입니다'); }
+});
+
+/* 유튜브 숏폼 */
+CONFIG.shorts.forEach((s) => {
+  const it = el('div', 'yi rv');
+  const box = el('div', 'yv'); box.append(videoBox(s.src, s.poster, s.title + ' 영상 미리보기'));
+  const bd = el('span', 'bd'); bd.append(el('i'), 'YouTube Shorts'); box.append(bd);
+  const lk = el('a', 'lk', '유튜브에서 전체 보기 ↗'); lk.href = 'https://www.youtube.com/shorts/' + s.id; lk.target = '_blank'; lk.rel = 'noopener'; lk.draggable = false;
+  it.append(box, el('div', 'cp', s.title), lk);
+  $('yt').append(it);
+});
+
+/* 마우스로 잡아 넘기기 (터치는 기본 스크롤 그대로) */
+function dragScroll(box) {
+  let down = false, moved = false, sx = 0, sl = 0, id = null;
+  box.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0 || box.scrollWidth <= box.clientWidth) return;
+    down = true; moved = false; sx = e.clientX; sl = box.scrollLeft; id = e.pointerId;
+  });
+  box.addEventListener('pointermove', (e) => {
+    if (!down || e.pointerId !== id) return;
+    const dx = e.clientX - sx;
+    if (!moved && Math.abs(dx) > 6) { moved = true; box.classList.add('drag'); try { box.setPointerCapture(id); } catch (_) {} }
+    if (moved) { box.scrollLeft = sl - dx; e.preventDefault(); }
+  });
+  const end = () => {
+    if (!down) return; down = false;
+    if (moved) { box.classList.remove('drag'); const keep = box.scrollLeft; box.scrollLeft = keep; setTimeout(() => { moved = false; }, 0); }
+  };
+  box.addEventListener('pointerup', end); box.addEventListener('pointercancel', end); box.addEventListener('lostpointercapture', end);
+  box.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+  box.addEventListener('dragstart', (e) => e.preventDefault());
+}
+
+
+/* 매장·크루 사진 넘기기 */
+CONFIG.gallery.forEach(([k, tag, cap]) => {
+  const f = el('figure'); const ph = el('div', 'ph'); const i = el('img'); i.src = 'img/' + k + '.webp'; i.alt = tag + ' - ' + cap; i.loading = 'lazy'; i.draggable = false; ph.append(i);
+  const fc = el('figcaption'); fc.append(el('b', null, tag), cap); f.append(ph, fc); $('gal').append(f);
+});
+const galStep = (d) => { const g = $('gal'), w = g.querySelector('figure').getBoundingClientRect().width + 10; g.scrollBy({ left: d * w, behavior: REDUCED ? 'auto' : 'smooth' }); };
+$('galPrev').onclick = () => galStep(-1); $('galNext').onclick = () => galStep(1);
+/* 지도: 화면 가까이 오면 불러오기 */
+(() => { const f = document.querySelector('.map iframe'); const go = () => { if (!f.src) f.src = f.dataset.src; };
+  if ('IntersectionObserver' in window) { const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { rootMargin: '400px 0px' }); o.observe(f); } else go(); })();
+/* 마퀴 띠 */
+['bandTr', 'bandTr2'].forEach((id) => { for (let r = 0; r < 2; r++) CONFIG.band.forEach((t) => $(id).append(el('span', null, t))); });
+
+document.querySelectorAll('.dragx').forEach(dragScroll);
+
+/* 숫자 · 연락처 */
+CONFIG.stats.forEach((s) => { const d = el('div', s.wide ? 'wide' : null); d.append(el('strong', null, s.v), el('span', null, s.k)); $('stats').append(d); });
+$('statSrc').textContent = CONFIG.statSource;
+const C = CONFIG.contact, TO = C.email;
+$('ftName').textContent = C.name; $('ftMail').textContent = C.email; $('ftPhone').textContent = C.phone ? ' · ' + C.phone : ''; $('ftAddr').textContent = C.address;
+$('toAddr').textContent = TO; $('toAddr2').textContent = TO;
+$('pdfBtn').href = CONFIG.proposalUrl;
+const STORE_ADDR = '서울특별시 강남구 압구정로2길 6 1층 109호 (키네틱웍스)';
+
+/* 회신 메일 */
+const UA = navigator.userAgent || '';
+const IN_KAKAO = /KAKAOTALK/i.test(UA), IS_MOBILE = /Android|iPhone|iPad|iPod/i.test(UA);
+const mode = () => document.querySelector('input[name=mode]:checked').value;
+const F = { co: 'co', nm: 'nm', ct: 'ct', tm: 'tm', memo: 'memo' };
+let SUBJ = '', BODY = '';
+function build() {
+  const m = mode(), v = Object.fromEntries(Object.keys(F).map((k) => [k, $(F[k]).value.trim()]));
+  const co = v.co || BRAND || '(회사명)';
+  $('tmf').hidden = m !== 'call';
+  SUBJ = '[데얼스 입점 문의] ' + co + (m === 'call' ? ' · 10분 통화 요청' : ' · 자료 요청');
+  let t = '안녕하세요, 데얼스 백동원 MD님.\n' + co + '입니다. 데얼스 입점 제안 페이지를 보고 연락드립니다.\n\n';
+  if (m === 'call') t += '10분 통화를 요청드립니다.\n통화 가능한 시간: ' + (v.tm || '회신 주시면 맞추겠습니다') + '\n';
+  else t += '입점 조건과 진행 방식을 메일로 먼저 받아 보고 싶습니다.\n';
+  if (v.nm || v.ct) t += '\n담당자: ' + (v.nm || '') + (v.ct ? ' / ' + v.ct : '') + '\n';
+  if (v.memo) t += '\n문의 내용: ' + v.memo + '\n';
+  t += '\n감사합니다.';
+  BODY = t;
+  $('prev').textContent = '받는 사람: ' + TO + '\n제목: ' + SUBJ + '\n\n' + BODY;
+  const s = encodeURIComponent(SUBJ), b = encodeURIComponent(BODY).replace(/%0A/g, '%0D%0A');
+  $('mailto').href = 'mailto:' + TO + '?subject=' + s + '&body=' + b;
+  $('gmail').href = 'https://mail.google.com/mail/?view=cm&fs=1&to=' + TO + '&su=' + s + '&body=' + encodeURIComponent(BODY);
+  $('ok').textContent = '';
+  if (IN_KAKAO) $('ext').href = extUrl();
+}
+function extUrl() {
+  const base = location.href.split('#')[0].split('?')[0];
+  const q = new URLSearchParams({ m: mode() });
+  if (BRAND) q.set('to', BRAND);
+  Object.keys(F).forEach((k) => { const x = $(F[k]).value.trim(); if (x) q.set(k, x); });
+  return 'kakaotalk://web/openExternal?url=' + encodeURIComponent(base + '?' + q.toString() + '#send');
+}
+/* 주소로 받은 값 채우기 (?co= ?m= 등, 카카오톡에서 넘어온 경우 포함) */
+(() => {
+  if (Q.get('m') === 'info') document.querySelector('input[name=mode][value=info]').checked = true;
+  $('co').value = clean(Q.get('co'), 60) || BRAND;
+  ['nm', 'ct', 'tm', 'memo'].forEach((k) => { const x = clean(Q.get(k), 1000); if (x) { $(F[k]).value = x; $(F[k]).closest('details').open = true; } });
+})();
+document.querySelectorAll('#send input, #send textarea').forEach((e) => e.addEventListener('input', build));
+build();
+if (IS_MOBILE) $('gmail').hidden = true;
+if (IN_KAKAO) { $('mailto').hidden = true; $('ext').hidden = false; $('kknote').hidden = false; }
+$('mailto').addEventListener('click', () => setTimeout(() => { $('guide').hidden = false; }, 900));
+$('co').addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); (IN_KAKAO ? $('ext') : $('mailto')).click(); } });
+
+/* 복사 · 토스트 */
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
+  try { const a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(a); a.select(); a.setSelectionRange(0, t.length); const ok = document.execCommand('copy'); a.remove(); return ok; } catch (e) { return false; }
+}
+let tt; function toast(m) { const t = $('toast'); t.textContent = m; t.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('on'), 2200); }
+$('share').onclick = async () => toast((await copyText(location.href.split('#')[0])) ? '페이지 주소를 복사했습니다' : '주소창의 주소를 길게 눌러 복사해 주세요');
+$('copyStore').onclick = async () => toast((await copyText(STORE_ADDR)) ? '매장 주소를 복사했습니다' : STORE_ADDR);
+$('copyaddr').onclick = async () => { $('ok').textContent = (await copyText(TO)) ? '메일 주소를 복사했습니다: ' + TO : '주소를 길게 눌러 복사해 주세요: ' + TO; };
+$('copy').onclick = async () => {
+  $('guide').hidden = false;
+  if (await copyText('받는 사람: ' + TO + '\n제목: ' + SUBJ + '\n\n' + BODY)) $('ok').textContent = '내용을 복사했습니다. 메일 앱에 붙여넣어 보내 주세요.';
+  else { const d = $('prev').closest('details'); d.open = true; const r = document.createRange(); r.selectNodeContents($('prev')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); $('ok').textContent = '내용을 선택했습니다. 길게 눌러 복사해 주세요.'; }
+};
+
+/* 숫자 올라가기 */
+function countUp(n) {
+  const to = +n.dataset.to, dec = +n.dataset.dec || 0, pre = n.dataset.pre || '', suf = n.dataset.suf || '';
+  const fmt = (x) => pre + (dec ? x.toFixed(dec) : Math.round(x).toLocaleString('ko-KR')) + suf;
+  const final = n.textContent;
+  if (REDUCED) return;
+  const t0 = performance.now(), d = 1400;
+  const step = (t) => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); n.textContent = fmt(to * e); if (k < 1) requestAnimationFrame(step); else n.textContent = final; };
+  requestAnimationFrame(step);
+}
+
+/* 영상 재생 관리 */
+const videos = [...document.querySelectorAll('video.lv')];
+function play(v) { if (!v.src) v.src = v.dataset.src; const r = v.play(); if (r && r.catch) r.catch(() => showBtn(v)); }
+function showBtn(v) {
+  let b = v.parentElement.querySelector('.vplay');
+  if (!b) { b = el('button', 'vplay', '▶'); b.type = 'button'; b.setAttribute('aria-label', '영상 재생'); b.onclick = () => { v.dataset.user = '1'; play(v); }; v.parentElement.append(b); }
+  b.hidden = false;
+}
+videos.forEach((v) => v.addEventListener('playing', () => { const p = v.parentElement.querySelector('.pst, img:not(.lv)'); if (p && p !== v) p.style.visibility = 'hidden'; const b = v.parentElement.querySelector('.vplay'); if (b) b.hidden = true; }));
+
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); io.unobserve(e.target);
+    e.target.querySelectorAll('.cnt').forEach(countUp);
+  }), { rootMargin: '0px 0px -10% 0px', threshold: 0.12 });
+  document.querySelectorAll('.rv, [class*="mo-"]').forEach((n) => io.observe(n));
+  const vo = new IntersectionObserver((es) => es.forEach((e) => {
+    const v = e.target;
+    if (e.isIntersecting) { if (REDUCED && !v.dataset.user) showBtn(v); else play(v); }
+    else if (!v.paused) v.pause();
+  }), { threshold: 0.25 });
+  videos.forEach((v) => vo.observe(v));
+} else {
+  document.querySelectorAll('.rv, [class*="mo-"]').forEach((n) => n.classList.add('in'));
+  videos.forEach(play);
+}
+addEventListener('touchend', () => videos.forEach((v) => { const r = v.getBoundingClientRect(); if (v.src && v.paused && r.top < innerHeight && r.bottom > 0 && !REDUCED) play(v); }), { once: true, passive: true });
+
+/* 탭 활성 · 하단 CTA */
+(() => {
+  const tabs = [...document.querySelectorAll('.tabs a')];
+  const secs = ['display', 'activity', 'content', 'join'].map((id) => $(id));
+  const upd = () => {
+    let on = 'display';
+    secs.forEach((s) => { if (s.getBoundingClientRect().top - 120 <= 0) on = s.id; });
+    tabs.forEach((t) => t.classList.toggle('on', t.dataset.t === on));
+    $('sticky').classList.toggle('on', $('top').getBoundingClientRect().bottom < 0 && $('send').getBoundingClientRect().top > innerHeight * 0.9);
+  };
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
+</script>
+</body>
+</html>
