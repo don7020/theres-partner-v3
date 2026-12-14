@@ -683,7 +683,7 @@ const Q = new URLSearchParams(location.search);
 const clean = (v, n) => (v || '').replace(/[\u0000-\u001f<>]/g, '').trim().slice(0, n);
 
 /* 수신 브랜드 치환 (?to=브랜드명) — textContent로만, 40자 제한 */
-const BRAND = clean(Q.get('to'), 40);
+const BRAND = ((v) => /%|\{|\}/.test(v) ? '' : v)(clean(Q.get('to'), 40)); // 치환 안 된 %name% 등은 무시
 if (BRAND) {
   $('joinBrand').textContent = BRAND;
   const r = $('ribbon'); r.textContent = '';
