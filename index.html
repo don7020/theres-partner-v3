@@ -372,9 +372,8 @@ footer b{color:#fff}
  .anum strong{font-size:28px}
  .ab.full .q{padding-top:0}
  .crew img{height:280px}
- /* 유튜브 3열 */
- .yt{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;gap:28px;padding-top:40px;cursor:auto}
- .swh{display:none}
+ /* 유튜브: 3개 보이고 4번째가 살짝 걸침, 옆으로 넘기기 */
+ .yt{grid-auto-columns:calc((100% - 56px)/3.25);gap:28px;padding-top:40px}
  .yi .cp{font-size:16px}
  .ynum{max-width:760px;margin-top:44px}
  .ynum strong{font-size:28px}
@@ -527,7 +526,7 @@ footer b{color:#fff}
  <div class="hd rv"><span class="num silver">03</span><div class="t"><div class="disp" id="s3">Content</div><small>유튜브 '데얼스 아웃도어'</small></div></div>
  <p class="intro rv">구독자 5.09만 명의 데얼스 유튜브에서 <b>상품을 콘텐츠로 먼저</b> 보여 줍니다. 콘텐츠에 상품을 태깅해 데얼스 상품 상세로 바로 이어집니다.</p>
  <div class="yt dragx" id="yt" aria-label="유튜브 숏폼, 옆으로 넘겨 보기"></div>
- <p class="swh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>옆으로 넘겨 보기</p>
+ <div class="galnav"><span class="swh2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>옆으로 넘겨 보기</span><span class="arr"><button type="button" id="ytPrev" aria-label="이전 영상">&#8592;</button><button type="button" id="ytNext" aria-label="다음 영상">&#8594;</button></span></div>
  <div class="ynum rv">
   <div><strong>1억 2백만</strong><span>누적 조회수</span></div>
   <div><strong>5.09만</strong><span>구독자</span></div>
@@ -655,13 +654,15 @@ const CONFIG = {
   proposalUrl: 'https://drive.google.com/file/d/12vrfiXe8hRIIdxwijih9q9L5zm8Amjbp/view?usp=sharing',
   contact: { name: '데얼스 MD 백동원', email: 'biz@theres.co', phone: '', address: '서울특별시 강남구 도산대로1길 70, 2층' },
   shorts: [
-    { id: 'f-JrUQ5ZHkI', title: '그동안 나만 이거 모르고 러닝했나', src: 'media/yt_running.mp4', poster: 'media/yt_running.jpg' },
+    { id: '5oSOmFB0zZs', title: '개 발바닥으로 만드는 러닝화', src: 'media/yt_paw.mp4', poster: 'media/yt_paw.jpg' },
     { id: 'g0z4NhE8VdA', title: '산책을 하루에 3번이나 하는 이유', src: 'media/yt_walk.mp4', poster: 'media/yt_walk.jpg' },
+    { id: 'VATmRejoU-8', title: '얼...얼마라고요?', src: 'media/yt_price.mp4', poster: 'media/yt_price.jpg' },
+    { id: 'f-JrUQ5ZHkI', title: '그동안 나만 이거 모르고 러닝했나', src: 'media/yt_running.mp4', poster: 'media/yt_running.jpg' },
     { id: 'eSaI5dD32gI', title: '당신은 사면 안되는 백팩', src: 'media/yt_backpack.mp4', poster: 'media/yt_backpack.jpg' },
   ],
   gallery: [
     ['store_ext', '매장', '신사동 가로수길 키네틱웍스 외관'], ['store_in1', '매장', '사이클링·러닝·등산 브랜드 편집샵'],
-    ['crew_run1', '러닝 크루', '매장에서 출발하는 정기 러닝'], ['store_in2', '매장', '카페 드 사이클리스트 등 프리미엄 브랜드'],
+    ['store_in2', '매장', '카페 드 사이클리스트 등 프리미엄 브랜드'],
     ['crew_ride1', '라이딩 크루', '매장 앞에서 출발하는 라이딩'], ['store_table', '매장', '크루와 고객이 모이는 공간'],
     ['crew_run2', '러닝 크루', '페이스별 그룹 러닝'], ['store_in3', '매장', '브랜드별 진열'],
     ['crew_ride2', '라이딩 크루', '한강 라이딩'], ['store_terrace', '매장', '라이딩 후 모이는 야외 테라스'], ['crew_run3', '러닝 크루', '한강 러닝'],
@@ -764,6 +765,8 @@ CONFIG.gallery.forEach(([k, tag, cap]) => {
 });
 const galStep = (d) => { const g = $('gal'), w = g.querySelector('figure').getBoundingClientRect().width + 10; g.scrollBy({ left: d * w, behavior: REDUCED ? 'auto' : 'smooth' }); };
 $('galPrev').onclick = () => galStep(-1); $('galNext').onclick = () => galStep(1);
+const ytStep = (d) => { const g = $('yt'), it = g.querySelector('.yi'), w = it.getBoundingClientRect().width + parseFloat(getComputedStyle(g).columnGap || 12); g.scrollBy({ left: d * w, behavior: REDUCED ? 'auto' : 'smooth' }); };
+$('ytPrev').onclick = () => ytStep(-1); $('ytNext').onclick = () => ytStep(1);
 /* 지도: 화면 가까이 오면 불러오기 */
 (() => { const f = document.querySelector('.map iframe'); const go = () => { if (!f.src) f.src = f.dataset.src; };
   if ('IntersectionObserver' in window) { const o = new IntersectionObserver((es) => { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { rootMargin: '400px 0px' }); o.observe(f); } else go(); })();
